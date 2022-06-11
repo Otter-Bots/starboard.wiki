@@ -1,6 +1,6 @@
 ## List of custom events on the `starboardEvents` emitter (accessible via `container.starboardEvents`)
 
-### In no particular order
+// In no particular order \\\
 
 * `starboardMessageReactionAddError` this is the event fired for an error on the MessageReactionAdd listener.
 * `starboardUpdateMsg` this is the event fired when a reaction is added or deleted from a message.
